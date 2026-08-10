@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>💋</title>
+
+<style>
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    background: #000;
+    font-family: Georgia, "Times New Roman", serif;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   MAIN APP
+========================= */
+
+.app {
+    width: 100%;
+    min-height: 100vh;
+
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            #fffdf8 0px,
+            #fffdf8 30px,
+            #eadfd7 31px,
+            #fffdf8 32px
+        );
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* =========================
+   PAGE SYSTEM
+========================= */
+
+.page {
+    min-height: 100vh;
+    width: 100%;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+
+    position: relative;
+}
+
+.page.active {
+    display: flex;
+    animation: pageIn .7s ease;
+}
+
+@keyframes pageIn {
+
+    from {
+        opacity: 0;
+        transform: scale(.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+
+/* =========================
+   WHITE CENTER BOX
+========================= */
+
+.box {
+
+    width: min(90%, 520px);
+
+    min-height: 430px;
+
+    background: rgba(255,255,255,.96);
+
+    border: 1px solid #ded5d0;
+
+    box-shadow:
+        0 10px 35px rgba(80,30,30,.18);
+
+    padding: 35px 25px;
+
+    text-align: center;
+
+    position: relative;
+
+    z-index: 5;
+}
+
+
+/* =========================
+   OPENING PAGE
+========================= */
+
+.opening h1 {
+
+    color: #762c38;
+
+    font-size:
+        clamp(32px, 8vw, 55px);
+
+    font-style: italic;
+
+    line-height: 1.15;
+
+    margin-bottom: 25px;
+}
+
+
+.subtitle {
+
+    background: #8b3042;
+
+    color: white;
+
+    border-radius: 30px;
+
+    padding: 12px 25px;
+
+    display: inline-block;
+
+    font-size: 14px;
+
+    line-height: 1.4;
+
+    margin-bottom: 45px;
+}
+
+
+.play {
+
+    width: 75px;
+
+    height: 75px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    border: 2px solid #8b3042;
+
+    color: #8b3042;
+
+    font-size: 35px;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.play:hover {
+
+    transform: scale(1.12);
+
+    background: #fff0f2;
+}
+
+.play:active {
+
+    transform: scale(.92);
+}
+
+
+/* =========================
+   KISS PAGE
+========================= */
+
+.kiss-page {
+
+    overflow: hidden;
+}
+
+
+.kiss-title {
+
+    font-size:
+        clamp(34px, 8vw, 58px);
+
+    color: #742a36;
+
+    font-style: italic;
+
+    line-height: 1.15;
+
+    margin: 25px 0;
+}
+
+
+.next {
+
+    background: white;
+
+    border: 2px solid #d8bfc1;
+
+    color: #61323a;
+
+    padding: 12px 28px;
+
+    border-radius: 12px;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 3px 8px rgba(0,0,0,.08);
+
+    transition: .25s;
+}
+
+
+.next:hover {
+
+    transform: scale(1.06);
+
+    background: #fff3f4;
+}
+
+
+.next:active {
+
+    transform: scale(.95);
+}
+
+
+/* =========================
+   KISS MARKS
+========================= */
+
+.kiss {
+
+    position: absolute;
+
+    width: 70px;
+
+    height: 45px;
+
+    z-index: 2;
+
+    pointer-events: none;
+
+    animation:
+        kissFloat
+        2.8s
+        ease-in-out
+        infinite;
+}
+
+
+/* TOP LIP */
+
+.kiss::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+
+    top: 5px;
+
+    transform: translateX(-50%);
+
+    width: 58px;
+
+    height: 25px;
+
+    background: #d71935;
+
+    clip-path: polygon(
+
+        0 40%,
+        18% 15%,
+        35% 25%,
+        50% 5%,
+        65% 25%,
+        82% 15%,
+        100% 40%,
+        80% 75%,
+        50% 100%,
+        20% 75%
+
+    );
+
+    filter:
+        drop-shadow(
+            0 2px 2px
+            rgba(80,0,0,.25)
+        );
+}
+
+
+/* BOTTOM LIP */
+
+.kiss::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+
+    top: 17px;
+
+    transform: translateX(-50%);
+
+    width: 58px;
+
+    height: 18px;
+
+    background: #c5112c;
+
+    clip-path: polygon(
+
+        0 35%,
+        20% 5%,
+        42% 20%,
+        50% 30%,
+        58% 20%,
+        80% 5%,
+        100% 35%,
+        75% 90%,
+        50% 100%,
+        25% 90%
+
+    );
+}
+
+
+@keyframes kissFloat {
+
+    0%,
+    100% {
+
+        transform:
+            scale(.8)
+            rotate(-5deg);
+
+        opacity: .65;
+    }
+
+    50% {
+
+        transform:
+            scale(1.12)
+            rotate(5deg);
+
+        opacity: 1;
+    }
+
+}
+
+
+/* =========================
+   KISS POSITIONS
+========================= */
+
+.k1 {
+    top: 5%;
+    left: 5%;
+    animation-delay: .1s;
+}
+
+.k2 {
+    top: 7%;
+    left: 38%;
+    animation-delay: .4s;
+}
+
+.k3 {
+    top: 5%;
+    right: 5%;
+    animation-delay: .7s;
+}
+
+.k4 {
+    top: 28%;
+    left: 2%;
+    animation-delay: .9s;
+}
+
+.k5 {
+    top: 30%;
+    right: 2%;
+    animation-delay: .2s;
+}
+
+.k6 {
+    bottom: 30%;
+    left: 3%;
+    animation-delay: .6s;
+}
+
+.k7 {
+    bottom: 27%;
+    right: 3%;
+    animation-delay: 1s;
+}
+
+.k8 {
+    bottom: 7%;
+    left: 7%;
+    animation-delay: .3s;
+}
+
+.k9 {
+    bottom: 5%;
+    left: 42%;
+    animation-delay: .8s;
+}
+
+.k10 {
+    bottom: 7%;
+    right: 7%;
+    animation-delay: .5s;
+}
+
+
+/* =========================
+   MESSAGE PAGES
+========================= */
+
+.message-box {
+
+    min-height: 450px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+.love-gif {
+
+    width: 145px;
+
+    height: 125px;
+
+    margin:
+        0 auto 20px;
+
+    position: relative;
+}
+
+
+/* HEART ANIMATION */
+
+.love-gif::before {
+
+    content: "♡";
+
+    position: absolute;
+
+    font-size: 90px;
+
+    color: #f18a9b;
+
+    left: 50%;
+
+    top: 10px;
+
+    transform:
+        translateX(-50%);
+
+    animation:
+        heartBeat
+        1.2s
+        infinite;
+}
+
+
+@keyframes heartBeat {
+
+    0%,
+    100% {
+
+        transform:
+            translateX(-50%)
+            scale(1);
+    }
+
+    50% {
+
+        transform:
+            translateX(-50%)
+            scale(1.18);
+    }
+
+}
+
+
+/* =========================
+   TEXT
+========================= */
+
+.message {
+
+    color: #3f3a39;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    margin:
+        15px auto 30px;
+
+    max-width: 420px;
+}
+
+
+.small-title {
+
+    color: #8b3042;
+
+    font-size: 30px;
+
+    font-style: italic;
+
+    line-height: 1.2;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   PHOTO PAGE
+========================= */
+
+.photo-box {
+
+    min-height: 500px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+/*
+    PHOTO CONTAINER
+
+    It will NOT crop your photo.
+*/
+
+.photo-frame {
+
+    width: 100%;
+
+    min-height: 250px;
+
+    max-height: 65vh;
+
+    border: 8px solid white;
+
+    background: #f2e5e3;
+
+    box-shadow:
+        0 4px 15px
+        rgba(0,0,0,.2);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    overflow: hidden;
+
+    margin-bottom: 25px;
+}
+
+
+/*
+    COMPLETE PHOTO
+
+    contain = shows the WHOLE image
+*/
+
+.photo-frame img {
+
+    display: block;
+
+    width: auto;
+
+    height: auto;
+
+    max-width: 100%;
+
+    max-height: 60vh;
+
+    object-fit: contain;
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.floating-heart {
+
+    position: fixed;
+
+    color: #d71935;
+
+    font-size: 22px;
+
+    pointer-events: none;
+
+    animation:
+        floatUp
+        4s
+        linear
+        forwards;
+
+    z-index: 50;
+}
+
+
+@keyframes floatUp {
+
+    from {
+
+        transform:
+            translateY(0)
+            scale(.6);
+
+        opacity: 1;
+    }
+
+    to {
+
+        transform:
+            translateY(-100vh)
+            scale(1.4);
+
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:500px) {
+
+    .page {
+
+        padding: 15px;
+    }
+
+
+    .box {
+
+        width: 94%;
+
+        padding:
+            28px 18px;
+    }
+
+
+    .opening h1 {
+
+        font-size: 39px;
+    }
+
+
+    .subtitle {
+
+        font-size: 11px;
+
+        padding:
+            10px 18px;
+
+        margin-bottom: 35px;
+    }
+
+
+    .kiss {
+
+        transform: scale(.72);
+    }
+
+
+    .message {
+
+        font-size: 15px;
+    }
+
+
+    .photo-box {
+
+        min-height: 520px;
+    }
+
+
+    /*
+       On phone the photo can
+       become taller while staying
+       completely visible.
+    */
+
+    .photo-frame {
+
+        min-height: 280px;
+
+        max-height: 60vh;
+
+        padding: 5px;
+    }
+
+
+    .photo-frame img {
+
+        max-width: 100%;
+
+        max-height: 55vh;
+
+        width: auto;
+
+        height: auto;
+    }
+
+}
+
+
+/* =========================
+   VERY SMALL PHONES
+========================= */
+
+@media(max-width:360px) {
+
+    .opening h1 {
+
+        font-size: 34px;
+    }
+
+
+    .kiss-title {
+
+        font-size: 34px;
+    }
+
+
+    .photo-frame {
+
+        min-height: 240px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+<div class="app">
+
+
+<!-- =====================================================
+     PAGE 0 — OPENING
+===================================================== -->
+
+<section
+    class="page active opening"
+    id="page0"
+>
+
+    <div class="box">
+
+        <h1>
+
+            Happy 7th Monthssary,
+            <br>
+            Babyyy
+
+        </h1>
+
+
+        <div class="subtitle">
+
+            Every kiss • every memory
+            • every heartbeat
+
+        </div>
+
+
+        <br>
+
+
+        <button
+            class="play"
+            onclick="nextPage()"
+        >
+
+            ▶
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PAGE 1 — SWEETEST KISSES
+===================================================== -->
+
+<section
+    class="page kiss-page"
+    id="page1"
+>
+
+
+    <!-- KISS MARKS -->
+
+    <div class="kiss k1"></div>
+
+    <div class="kiss k2"></div>
+
+    <div class="kiss k3"></div>
+
+    <div class="kiss k4"></div>
+
+    <div class="kiss k5"></div>
+
+    <div class="kiss k6"></div>
+
+    <div class="kiss k7"></div>
+
+    <div class="kiss k8"></div>
+
+    <div class="kiss k9"></div>
+
+    <div class="kiss k10"></div>
+
+
+    <div class="box">
+
+
+        <h1 class="kiss-title">
+
+            My Sweetest Kisses
+
+        </h1>
+
+
+        <p class="message">
+
+            Every kiss I send carries
+            a little piece of my heart
+            to you.
+
+        </p>
+
+
+        <button
+            class="next"
+            onclick="nextPage()"
+        >
+
+            Next Kiss →
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PAGE 2
+===================================================== -->
+
+<section
+    class="page"
+    id="page2"
+>
+
+    <div class="box message-box">
+
+
+        <div class="love-gif"></div>
+
+
+        <p class="message">
+
+            I miss the way your presence
+            makes everything feel calm.
+
+            <br>
+
+            Even a small thought of you
+            can change my whole day.
+
+            <br>
+
+            I hope I get to hold you
+            again soon.
+
+        </p>
+
+
+        <button
+            class="next"
+            onclick="nextPage()"
+        >
+
+            Next Kiss →
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PAGE 3
+===================================================== -->
+
+<section
+    class="page"
+    id="page3"
+>
+
+    <div class="box message-box">
+
+
+        <div class="love-gif"></div>
+
+
+        <h2 class="small-title">
+
+            One More Kiss
+
+        </h2>
+
+
+        <p class="message">
+
+            If I could send you a kiss
+            right now, I would send you
+            a thousand of them.
+
+            <br><br>
+
+            One for every moment
+            I miss you, and one more
+            because I love you.
+
+        </p>
+
+
+        <button
+            class="next"
+            onclick="nextPage()"
+        >
+
+            Next Kiss →
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PAGE 4
+===================================================== -->
+
+<section
+    class="page"
+    id="page4"
+>
+
+    <div class="box message-box">
+
+
+        <div class="love-gif"></div>
+
+
+        <h2 class="small-title">
+
+            My Favorite Person
+
+        </h2>
+
+
+        <p class="message">
+
+            Distance may keep us apart
+            sometimes, but it can never
+            make my love for you
+            any smaller.
+
+            <br><br>
+
+            You are always in my thoughts
+            and forever in my heart.
+
+        </p>
+
+
+        <button
+            class="next"
+            onclick="nextPage()"
+        >
+
+            Our Memory →
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PAGE 5 — PHOTO
+===================================================== -->
+
+<section
+    class="page"
+    id="page5"
+>
+
+    <div class="box photo-box">
+
+
+        <h2 class="small-title">
+
+            Our Little Memory
+
+        </h2>
+
+
+        <!--
+            IMPORTANT:
+
+            Put photo1.jpg in the SAME
+            folder as index.html.
+        -->
+
+        <div class="photo-frame">
+
+            <img
+                src="photo1.jpg"
+                alt="Our Memory"
+            >
+
+        </div>
+
+
+        <p class="message">
+
+            A little memory that I will
+            always keep close to my heart.
+
+        </p>
+
+
+        <button
+            class="next"
+            onclick="nextPage()"
+        >
+
+            Continue →
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PAGE 6 — FINAL
+===================================================== -->
+
+<section
+    class="page"
+    id="page6"
+>
+
+    <div class="box message-box">
+
+
+        <div class="love-gif"></div>
+
+
+        <h1 class="kiss-title">
+
+            I Love You
+
+        </h1>
+
+
+        <p class="message">
+
+            Happy Monthssary, baby.
+
+            <br><br>
+
+            Thank you for being one of
+            the sweetest parts of my life.
+
+            <br><br>
+
+            Every kiss, every memory,
+            every moment with you means
+            so much to me.
+
+            <br><br>
+
+            <b>Forever yours. ❤️</b>
+
+        </p>
+
+
+        <button
+            class="next"
+            onclick="restart()"
+        >
+
+            Read Again ↻
+
+        </button>
+
+    </div>
+
+</section>
+
+
+</div>
+
+
+
+<script>
+
+/* =====================================================
+   PAGE SYSTEM
+===================================================== */
+
+let currentPage = 0;
+
+const pages =
+    document.querySelectorAll(".page");
+
+
+/* SHOW PAGE */
+
+function showPage(number) {
+
+    pages.forEach(function(page) {
+
+        page.classList.remove("active");
+
+    });
+
+
+    pages[number]
+        .classList
+        .add("active");
+
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+
+
+/* =====================================================
+   NEXT PAGE
+===================================================== */
+
+function nextPage() {
+
+    if (
+        currentPage <
+        pages.length - 1
+    ) {
+
+        currentPage++;
+
+        showPage(currentPage);
+
+        createHearts();
+
+    }
+
+}
+
+
+/* =====================================================
+   RESTART
+===================================================== */
+
+function restart() {
+
+    currentPage = 0;
+
+    showPage(currentPage);
+
+}
+
+
+/* =====================================================
+   FLOATING HEART EFFECT
+===================================================== */
+
+function createHearts() {
+
+    for (
+        let i = 0;
+        i < 7;
+        i++
+    ) {
+
+        setTimeout(function() {
+
+
+            const heart =
+                document.createElement("div");
+
+
+            heart.className =
+                "floating-heart";
+
+
+            heart.innerHTML = "♥";
+
+
+            heart.style.left =
+                Math.random() * 100 + "vw";
+
+
+            heart.style.bottom =
+                "-30px";
+
+
+            heart.style.fontSize =
+                (
+                    15 +
+                    Math.random() * 18
+                ) + "px";
+
+
+            document.body.appendChild(
+                heart
+            );
+
+
+            setTimeout(function() {
+
+                heart.remove();
+
+            }, 4000);
+
+
+        }, i * 180);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
